@@ -155,8 +155,8 @@ $save_dir
 如果TELEVAL对您的研究有帮助，期待您能给一个⭐和引用
 ```bibtex
 @article{li2025televal,
-  title={TELEVAL: A Dynamic Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios},
-  author={Zehan Li and Hongjie Chen and Qing Wang and Yuxin Zhang and Jing Zhou and Hang Lv and Mengjie Du and Yaodong Song and Jie Lian and Jian Kang and Jie Li and Yongxiang Li and Xuelong Li},
+  title={TELEVAL: A Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios},
+  author={Zehan Li and Hongjie Chen and Qing Wang and Yuxin Zhang and Jing Zhou and Hang Lv and Mengjie Du and Yaodong Song and Jie Lian and Jian Kang and Jie Li and Yongxiang Li},
   journal={arXiv preprint arXiv:2507.18061},
   year={2025}
 }
