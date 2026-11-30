@@ -10,7 +10,7 @@
 </div>
 
 <p align="center">
-🤗 <a href="https://huggingface.co/datasets/Tele-AI/TeleSpeech-AudioBench" target="_blank">HuggingFace Dataset</a>️ • 
+🤗 <a href="https://huggingface.co/datasets/XingChen-AGI/Xing-Audio-TELEVAL" target="_blank">HuggingFace Dataset</a>️ •
 🤖 <a href="https://modelscope.cn/datasets/TeleAI/TELEVAL/files" target="_blank">ModelScope</a> • 
 📃 <a href="https://arxiv.org/abs/2507.18061" target="_blank">Technical Report</a>
 </p>

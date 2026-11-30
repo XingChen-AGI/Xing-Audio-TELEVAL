@@ -1,6 +1,6 @@
 scene-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/scene-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/scene-zh
     ref_col: answer
     query_col: query

@@ -1,7 +1,7 @@
 llamaqa-en:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/llamaqa-en
+    file: XingChen-AGI/Xing-Audio-TELEVAL/llamaqa-en
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -9,7 +9,7 @@ llamaqa-en:
 llamaqa-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/llamaqa-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/llamaqa-zh
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -17,7 +17,7 @@ llamaqa-zh:
 triviaqa-en:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/triviaqa-en
+    file: XingChen-AGI/Xing-Audio-TELEVAL/triviaqa-en
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -25,7 +25,7 @@ triviaqa-en:
 triviaqa-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/triviaqa-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/triviaqa-zh
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -33,7 +33,7 @@ triviaqa-zh:
 webq-en:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/webq-en
+    file: XingChen-AGI/Xing-Audio-TELEVAL/webq-en
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -41,7 +41,7 @@ webq-en:
 webq-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/webq-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/webq-zh
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -49,7 +49,7 @@ webq-zh:
 chinesesimpleqa-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/chinesesimpleqa-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/chinesesimpleqa-zh
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -57,7 +57,7 @@ chinesesimpleqa-zh:
 chinese_quiz-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/chinese_quiz-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/chinese_quiz-zh
     ref_col: answer
     query_col: query
     batch_size: 1

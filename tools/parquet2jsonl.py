@@ -146,8 +146,8 @@ if __name__ == "__main__":
     elif choice == "3":
         # 3. Download from specified sources only
         export_parquet_to_jsonl(paths=[
-            "Tele-AI/TELEVAL/age-zh",
-            "Tele-AI/TELEVAL/llamaqa-zh"
+            "XingChen-AGI/Xing-Audio-TELEVAL/age-zh",
+            "XingChen-AGI/Xing-Audio-TELEVAL/llamaqa-zh"
         ], save_root_dir=save_root_dir, auto_download=True)
     elif choice == "4":
         # 4. Parquet files already exist locally; process only 

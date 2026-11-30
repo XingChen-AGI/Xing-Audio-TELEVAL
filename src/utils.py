@@ -145,8 +145,8 @@ def parse_repo_and_pattern(path: str):
     # --- Case 2: split by "/" to detect HF repo ---
     parts = path.strip("/").split("/")
     if len(parts) >= 2:
-        # Tele-AI/TeleSpeech-AudioBench, noise-zh/babble_-5dB-zh
-        # Tele-AI/TeleSpeech-AudioBench, llamaqa-zh
+        # XingChen-AGI/Xing-Audio-TELEVAL, noise-zh/babble_-5dB-zh
+        # XingChen-AGI/Xing-Audio-TELEVAL, llamaqa-zh
         repo = "/".join(parts[:2])
         pattern = "/".join(parts[2:]) if len(parts) > 2 else None
         if pattern:

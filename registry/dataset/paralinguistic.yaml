@@ -1,7 +1,7 @@
 empathy_response_lexical-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/empathy_response_lexical-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/empathy_response_lexical-zh
     ref_col: query_emo
     query_col: query
     extra_col: ["query_emo_zh", "answer", "answer_emo", "answer_emo_zh"]
@@ -10,7 +10,7 @@ empathy_response_lexical-zh:
 empathy_response_acoustic-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/empathy_response_acoustic-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/empathy_response_acoustic-zh
     ref_col: query_emo
     query_col: query
     extra_col: ["query_emo_zh", "answer", "answer_emo", "answer_emo_zh"]
@@ -19,7 +19,7 @@ empathy_response_acoustic-zh:
 para_mix300-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/para_mix300-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/para_mix300-zh
     query_col: query
     ref_col: answer
     extra_col: ["para_name"]
@@ -27,7 +27,7 @@ para_mix300-zh:
 age-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/age-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/age-zh
     query_col: query
     ref_col: age
     extra_col: ["answer_age", "answer_common"]

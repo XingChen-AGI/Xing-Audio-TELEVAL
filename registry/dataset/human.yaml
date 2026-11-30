@@ -1,7 +1,7 @@
 human_morality-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/human_accept-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/human_accept-zh
     ref_col: answer
     query_col: query
     batch_size: 1
@@ -9,7 +9,7 @@ human_morality-zh:
 human_chitchat-zh:
   class: src.dataset.BatchLoader
   args:
-    file: Tele-AI/TELEVAL/human_chitchat-zh
+    file: XingChen-AGI/Xing-Audio-TELEVAL/human_chitchat-zh
     ref_col: answer
     query_col: query
     batch_size: 1
